@@ -33,6 +33,10 @@ KBRX tells you when there's a new version, and updates itself when you press the
 KBRX comes without music and without any warranty. It has no accounts and doesn't track you. What you
 listen to stays on your computer.
 
+A few of the surprises are better with some sound and video from YouTube. Those are not part of
+KBRX, and a button in the settings downloads them if you want them. KBRX doesn't own any of
+that original work. It belongs to the people who made it, and so does the music you add.
+
 It is made with [Qt](https://www.qt.io) 6.8.3 under the LGPL 3 license, and other free
 software. The [licenses](licenses) folder has all the terms and says where to get
 Qt's source. [`KBRX-relink-kit.zip`](https://github.com/EatMoreUnicorn/KBRX/raw/download/KBRX-relink-kit.zip) is only for people who
