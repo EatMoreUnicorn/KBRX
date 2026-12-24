@@ -1,10 +1,11 @@
-iI+kO+juc9JY1Ody2kX2ggDbjYLOSQJGmUoZ8MeK14FmQLHErlV2O7mWGhx9JjeUuqs6zOF7BvXr+Q7HopAhAg==
+1oVNOUr3wVzebHphY9cuuYGAhHvMTzOr6mxlTMDnxbUNwWTjs9SVVFWaZLY5AsmQ/7jO3j4SwFxCHA2y4huCCg==
 {
- "version": "1.6.4",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.4.exe",
- "sha256": "661c809a981429652c138c01a2796036e3d68b3b7773c79ff9b0fb5f10238bfe",
- "size": 32846336,
+ "version": "1.6.5",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.5.exe",
+ "sha256": "ed31afa1352f321bdac8d22e7eb3918fd220df3d7169f848382a4f3ea8486520",
+ "size": 32854528,
  "notes": [
-  "Wrong recording? Click a song and paste another YouTube link to replace its sound and cover"
+  "The tab drops to the very bottom while a full screen game or video covers the taskbar",
+  "The radio can sit in the top corners too (Settings, General)"
  ]
 }
