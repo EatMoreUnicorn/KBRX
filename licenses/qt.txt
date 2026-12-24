@@ -10,8 +10,8 @@ Qt's source:
   https://download.qt.io/archive/qt/6.8/6.8.3/
 
 You may change Qt and use KBRX with your changed Qt. KBRX-relink-kit.zip, next to
-each download on https://github.com/EatMoreUnicorn/KBRX/releases, has the parts of
-KBRX in compiled form and says how to put them together with another Qt. You may
+each download on https://github.com/EatMoreUnicorn/KBRX/tree/download, has the
+parts of KBRX in compiled form and says how to put them together with another Qt. You may
 also take KBRX apart to find out how it works with your changes.
 
 The C and C++ runtime of MinGW-w64 and GCC is built in as well: mingw-w64.txt, and the

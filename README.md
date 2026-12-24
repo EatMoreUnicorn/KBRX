@@ -20,7 +20,7 @@ playing while you're listening to another one.
 
 ## Download
 
-**[Get KBRX for Windows](https://github.com/EatMoreUnicorn/KBRX/releases/latest/download/KBRX.zip)** (Windows 10 or 11, 64-bit)
+**[Get KBRX for Windows](https://github.com/EatMoreUnicorn/KBRX/raw/download/KBRX.zip)** (Windows 10 or 11, 64-bit)
 
 1. Unzip it and put the KBRX folder where you want to keep it, such as Documents.
 2. Open `KBRX.exe`. Windows may say it doesn't know the program, because it isn't signed with a paid certificate. Press **More info**, then **Run anyway**.
@@ -35,5 +35,5 @@ listen to stays on your computer.
 
 It is made with [Qt](https://www.qt.io) 6.8.3 under the LGPL 3 license, and other free
 software. The [licenses](licenses) folder has all the terms and says where to get
-Qt's source. `KBRX-relink-kit.zip`, next to each download, is only for people who
+Qt's source. [`KBRX-relink-kit.zip`](https://github.com/EatMoreUnicorn/KBRX/raw/download/KBRX-relink-kit.zip) is only for people who
 want to put KBRX together with a Qt of their own.
