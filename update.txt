@@ -1,0 +1,14 @@
+NK/NpRiAjWzZQaZUK9penUF4fj5o1hI2+s3F1XuPz4/fL6aGEVel1Wc/flfrfVhDo2WQeGrAy9lZzVSmWYnxCw==
+{
+ "version": "1.5.1",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.5.1.exe",
+ "sha256": "ef7cfac825ba25ec0df1342a8282c99f44ef4d6a983f8e650810999363e64483",
+ "size": 32148992,
+ "notes": [
+  "KBRX updates itself from now on",
+  "A tour, and a help page with a contact form",
+  "Settings are sorted into tabs",
+  "The station list keeps its place while you edit",
+  "You can delete songs from a station's page"
+ ]
+}
