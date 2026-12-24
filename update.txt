@@ -1,11 +1,10 @@
-vLV0ldVgvcn3kZ9+JGp/J7oHmqW7x+kZcnG6eYT+S5sAmZQrsEeeWBDkum/XmycXRvi/SnAhrGOOTIbvhyKjAQ==
+iI+kO+juc9JY1Ody2kX2ggDbjYLOSQJGmUoZ8MeK14FmQLHErlV2O7mWGhx9JjeUuqs6zOF7BvXr+Q7HopAhAg==
 {
- "version": "1.6.3",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.3.exe",
- "sha256": "e1787e354fa609a8e6cbeb31a7ac663db91bf01221b094a04a456983388fe299",
- "size": 32763392,
+ "version": "1.6.4",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.4.exe",
+ "sha256": "661c809a981429652c138c01a2796036e3d68b3b7773c79ff9b0fb5f10238bfe",
+ "size": 32846336,
  "notes": [
-  "Fixed: KBRX was slow since 1.6.2",
-  "Help explains how to tune the announcers"
+  "Wrong recording? Click a song and paste another YouTube link to replace its sound and cover"
  ]
 }
