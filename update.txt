@@ -1,14 +1,14 @@
-QTM2uBmA02e2Xng9HqOnx9V1keFLyEi7ZX9TYEWSuNjY66wDqcpMWrN0PU0J2bGLhFPHd2dY1VtU6LYfnWHAAg==
+Av2UfXhaX1Im1ef4hzXIQqtYK/xWm77KRQr/N5FZ/ZGTNyFEsZ4QAIS8qEIkoQH9LwMzfuplKJ3kyXb3WxNXCQ==
 {
- "version": "1.6.0",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.0.exe",
- "sha256": "19fe2e7763db987efdfbf4314c424ad0cd19ecfbc29424896b16804d52c17b71",
- "size": 32676352,
+ "version": "1.6.1",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.1.exe",
+ "sha256": "3e34b8c3a8c3c00335d0baa6e7e624b8f8b83e836252b82d13db9b54f0940d84",
+ "size": 32723968,
  "notes": [
-  "Your stats: this year, earlier years and all time",
-  "A yearly Wrapped at the end of December, with a picture to share",
-  "An alarm clock, under Sleep",
-  "Songs blend into each other. Settings, Sound turns that off",
-  "Emergencies. And pirates"
+  "Pirate FM comes with every KBRX. It needs a few songs first, under Station lists",
+  "Extras for the surprises, under Settings, Surprises",
+  "Pirates make a better entrance",
+  "A station box fills a station of the same name that is still empty, and brings its DJ",
+  "The color of the small tab spreads from the station's icon"
  ]
 }
