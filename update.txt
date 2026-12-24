@@ -1,14 +1,10 @@
-Av2UfXhaX1Im1ef4hzXIQqtYK/xWm77KRQr/N5FZ/ZGTNyFEsZ4QAIS8qEIkoQH9LwMzfuplKJ3kyXb3WxNXCQ==
+0C7zR0VksTHrtJ/sEGmNTCHE8YhjU68to3tXgvpueIJmVBs38MSIrU2mCDni5vB/Ip4jlOXTq0NNlHOcW0PnDA==
 {
- "version": "1.6.1",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.1.exe",
- "sha256": "3e34b8c3a8c3c00335d0baa6e7e624b8f8b83e836252b82d13db9b54f0940d84",
- "size": 32723968,
+ "version": "1.6.2",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.2.exe",
+ "sha256": "698e1c28235168186ab08c22f6b478ef22bc3e6f8d7802d29741f0d1c789a1cf",
+ "size": 32752128,
  "notes": [
-  "Pirate FM comes with every KBRX. It needs a few songs first, under Station lists",
-  "Extras for the surprises, under Settings, Surprises",
-  "Pirates make a better entrance",
-  "A station box fills a station of the same name that is still empty, and brings its DJ",
-  "The color of the small tab spreads from the station's icon"
+  "Voices getting a word wrong? Try other spellings and hear them, on the Announcers page"
  ]
 }
