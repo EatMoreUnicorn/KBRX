@@ -1,10 +1,11 @@
-0C7zR0VksTHrtJ/sEGmNTCHE8YhjU68to3tXgvpueIJmVBs38MSIrU2mCDni5vB/Ip4jlOXTq0NNlHOcW0PnDA==
+vLV0ldVgvcn3kZ9+JGp/J7oHmqW7x+kZcnG6eYT+S5sAmZQrsEeeWBDkum/XmycXRvi/SnAhrGOOTIbvhyKjAQ==
 {
- "version": "1.6.2",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.2.exe",
- "sha256": "698e1c28235168186ab08c22f6b478ef22bc3e6f8d7802d29741f0d1c789a1cf",
- "size": 32752128,
+ "version": "1.6.3",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.3.exe",
+ "sha256": "e1787e354fa609a8e6cbeb31a7ac663db91bf01221b094a04a456983388fe299",
+ "size": 32763392,
  "notes": [
-  "Voices getting a word wrong? Try other spellings and hear them, on the Announcers page"
+  "Fixed: KBRX was slow since 1.6.2",
+  "Help explains how to tune the announcers"
  ]
 }
