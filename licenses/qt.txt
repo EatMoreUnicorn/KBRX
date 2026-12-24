@@ -1,0 +1,20 @@
+KBRX uses Qt 6.8.3, copyright The Qt Company Ltd. and other contributors, under
+the GNU Lesser General Public License version 3 (qt-lgpl-3.txt, which adds to
+qt-gpl-3.txt). Qt is built into KBRX.exe. It was not changed.
+
+Qt's source:
+  https://github.com/qt/qtbase/tree/v6.8.3
+  https://github.com/qt/qtdeclarative/tree/v6.8.3
+  https://github.com/qt/qtsvg/tree/v6.8.3
+  https://github.com/qt/qtshadertools/tree/v6.8.3
+  https://download.qt.io/archive/qt/6.8/6.8.3/
+
+You may change Qt and use KBRX with your changed Qt. KBRX-relink-kit.zip, next to
+each download on https://github.com/EatMoreUnicorn/KBRX/releases, has the parts of
+KBRX in compiled form and says how to put them together with another Qt. You may
+also take KBRX apart to find out how it works with your changes.
+
+The C and C++ runtime of MinGW-w64 and GCC is built in as well: mingw-w64.txt, and the
+GCC Runtime Library Exception, https://www.gnu.org/licenses/gcc-exception-3.1.html.
+
+What Qt itself includes from others is in qt-third-party.txt.
