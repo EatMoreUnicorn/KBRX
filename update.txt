@@ -1,15 +1,13 @@
-hs9hImljhNGO3sbimpnf8sBGj9ifZEvVC7+yArr8M42IxNQkMHIB0gx3VPO3e8TO9Q0VQW25OcJoa1P2PMbNBA==
+umcAEi6yiExGlavWunnmIhLbjq5uLUh9/4rWY3ppSQ/jdlhySNqjBqm01Fyi/dOeVNxIjjCNYml18zp/6+mjBw==
 {
- "version": "1.7.0 beta 2",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/beta/KBRX-1.7.0-beta-2.exe",
- "sha256": "45bf4517e07a3418204fec1d47e21f09eaae11fb55931d82dacf75d5e316e690",
- "size": 33185792,
+ "version": "1.7.0 beta 3",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/beta/KBRX-1.7.0-beta-3.exe",
+ "sha256": "96dce865435f78415200d9b38e9214efd5a0f6931d90895a6007a72465c44cca",
+ "size": 33442816,
  "notes": [
-  "Repeat: the button beside the speed plays the song that's on again, until you skip it or change station",
-  "Edit the mini player: choose its buttons, drag them into order, start from a preset or save your own (Settings, General, or right-click it)",
-  "New mini player buttons: repeat, shuffle, favorite, mute, Surprise me and lyrics",
-  "Shuffle can be switched off for a station, so it plays in the order its songs were added",
-  "Read-outs: one switch for every station, or station by station (Settings, DJs)",
-  "Copy-protected songs say so when they can't be downloaded"
+  "Mix stations: tick two or more and their songs play together on one station, until you end the mix or keep it (Mix, beside Stations in the studio)",
+  "Opening hours: any station can be on the dial for only some hours of the day (on its page)",
+  "Games: match a game with a station, and KBRX tunes there when the game opens (Settings, Games)",
+  "One new surprise"
  ]
 }

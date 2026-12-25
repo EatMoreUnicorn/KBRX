@@ -2,7 +2,14 @@
 
 New features of KBRX show up here first, one at a time, while they are still being worked on. They can crash or act strange. For everyday listening, get the [normal version](https://github.com/EatMoreUnicorn/KBRX).
 
-**Now: 1.7.0 beta 2**
+**Now: 1.7.0 beta 3**
+
+- Mix stations: tick two or more and their songs play together on one station, until you end the mix or keep it (Mix, beside Stations in the studio)
+- Opening hours: any station can be on the dial for only some hours of the day (on its page)
+- Games: match a game with a station, and KBRX tunes there when the game opens (Settings, Games)
+- One new surprise
+
+Since 1.7.0 beta 2
 
 - Repeat: the button beside the speed plays the song that's on again, until you skip it or change station
 - Edit the mini player: choose its buttons, drag them into order, start from a preset or save your own (Settings, General, or right-click it)
