@@ -1,16 +1,15 @@
-LHxFWshvhU1ZwKeE9BamptQZzUTBNY2AAtRXGk3dRg8OKB0p6useexj+jFFePfd+cg2SFk8vsWqJ958JzZz/Ag==
+hs9hImljhNGO3sbimpnf8sBGj9ifZEvVC7+yArr8M42IxNQkMHIB0gx3VPO3e8TO9Q0VQW25OcJoa1P2PMbNBA==
 {
- "version": "1.7.0 beta 1",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/beta/KBRX-1.7.0-beta-1.exe",
- "sha256": "3f14c49bbf18f53897dfbf095f21498cab8519d901114f88051e9a0cec796e21",
- "size": 33090560,
+ "version": "1.7.0 beta 2",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/beta/KBRX-1.7.0-beta-2.exe",
+ "sha256": "45bf4517e07a3418204fec1d47e21f09eaae11fb55931d82dacf75d5e316e690",
+ "size": 33185792,
  "notes": [
-  "In between: press Mini on the open radio to keep the station, the song and buttons for last song, power and next song on screen",
-  "Quit KBRX has its own button, at the top of the radio and at the bottom left of the studio",
-  "Going back starts the song over once it has played for 45 seconds",
-  "Select and delete many songs at once, or everything on a station",
-  "Scratch the song while you drag the dot: Settings, General, under the dot's own switch",
-  "Links from SoundCloud, Bandcamp and more sites in Add music",
-  "One new surprise, somewhere on the radio"
+  "Repeat: the button beside the speed plays the song that's on again, until you skip it or change station",
+  "Edit the mini player: choose its buttons, drag them into order, start from a preset or save your own (Settings, General, or right-click it)",
+  "New mini player buttons: repeat, shuffle, favorite, mute, Surprise me and lyrics",
+  "Shuffle can be switched off for a station, so it plays in the order its songs were added",
+  "Read-outs: one switch for every station, or station by station (Settings, DJs)",
+  "Copy-protected songs say so when they can't be downloaded"
  ]
 }
