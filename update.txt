@@ -1,11 +1,10 @@
-1oVNOUr3wVzebHphY9cuuYGAhHvMTzOr6mxlTMDnxbUNwWTjs9SVVFWaZLY5AsmQ/7jO3j4SwFxCHA2y4huCCg==
+UidWeyF9vbHzh92r93cNqGEB6rpu20bkxax58umjvGA1CQUT48SUNlx7sCJW2rwxsovtCUdlWurtUqqd+93NDA==
 {
- "version": "1.6.5",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.5.exe",
- "sha256": "ed31afa1352f321bdac8d22e7eb3918fd220df3d7169f848382a4f3ea8486520",
- "size": 32854528,
+ "version": "1.6.6",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.6.exe",
+ "sha256": "6471257e00b4dcc2b7f0cc247c2d6a727653ab68d7d7b76ad97c834184fdcd97",
+ "size": 32870912,
  "notes": [
-  "The tab drops to the very bottom while a full screen game or video covers the taskbar",
-  "The radio can sit in the top corners too (Settings, General)"
+  "KBRX now tells you once when there's a new version, with a small notification and a red dot on the tab"
  ]
 }
