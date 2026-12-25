@@ -1,11 +1,10 @@
-+32W2i59RtxCK+f0hSI6EVDnBexJJ6pJZBI8tjUMH/7JAqPicP3JLz0jCl1MyKzzUj62LZFWc5+A4rn+w1L7Ag==
+y7+asU/bs7s6HpQ1dGn6yVr2CrMhMefOe0llcZ41U68/zUbX4K+odZ/ls0qiisMIdpBJMyTQAZ7yg6W68kVeCw==
 {
- "version": "1.6.7",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.7.exe",
- "sha256": "b42e4f3569e71976eddc5dcfb678a4f634aafa920e9f17aed2b5a2dcbc30305b",
- "size": 32873984,
+ "version": "1.6.8",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/download/KBRX-1.6.8.exe",
+ "sha256": "4cdcc35287e173b5721f0c0e94fe08d7d068499eab17aadca9203e4c9051171a",
+ "size": 32888320,
  "notes": [
-  "Uses much less memory: closed windows give back what they used",
-  "Fixes a crash that could happen when closing KBRX while the Windows voice was recording"
+  "An option to try experimental versions early, at the bottom of Settings, Updates. It's off unless you turn it on, and you can always go back"
  ]
 }
