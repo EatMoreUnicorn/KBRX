@@ -1,13 +1,12 @@
-umcAEi6yiExGlavWunnmIhLbjq5uLUh9/4rWY3ppSQ/jdlhySNqjBqm01Fyi/dOeVNxIjjCNYml18zp/6+mjBw==
+eqGkaUsKj5PAZxblZx8nFlxebw/iYohM2QHr9prHYoJM/PrJHw2A3NyOo9npW7eXKGqjsA1iibCuBnVBmnE2BQ==
 {
- "version": "1.7.0 beta 3",
- "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/beta/KBRX-1.7.0-beta-3.exe",
- "sha256": "96dce865435f78415200d9b38e9214efd5a0f6931d90895a6007a72465c44cca",
- "size": 33442816,
+ "version": "1.7.0 beta 4",
+ "file": "https://raw.githubusercontent.com/EatMoreUnicorn/KBRX/beta/KBRX-1.7.0-beta-4.exe",
+ "sha256": "e78e2aed8f289d456bbcd3377cfd53b3f0cd1c4ad8033d8e226740c5878fe8df",
+ "size": 33439744,
  "notes": [
-  "Mix stations: tick two or more and their songs play together on one station, until you end the mix or keep it (Mix, beside Stations in the studio)",
-  "Opening hours: any station can be on the dial for only some hours of the day (on its page)",
-  "Games: match a game with a station, and KBRX tunes there when the game opens (Settings, Games)",
-  "One new surprise"
+  "Going back starts the song over once it has played for 20 seconds, not 45",
+  "Ctrl + Alt + right-click on the mini player opens its settings. A plain right-click does nothing there now",
+  "Every station is always shuffled again. The switch from beta 2 and its mini player button are gone"
  ]
 }
